@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="روابط سوفتات وخدمات يوسف عبدالصادق للدش والشبكات.">
+  <title>يوسف عبدالصادق للدش والشبكات | Y/A</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: Tahoma, Arial, sans-serif;
+      background: #07111f;
+      color: #f4f7fb;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      --muted: #9cacc1;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      min-width: 320px;
+      min-height: 100vh;
+      margin: 0;
+      background:
+        radial-gradient(ellipse at 50% -18%, rgba(32, 113, 160, .28), transparent 55%),
+        radial-gradient(ellipse at 100% 55%, rgba(19, 62, 111, .14), transparent 35%),
+        #07111f;
+    }
+
+    .page {
+      width: min(1120px, calc(100% - 40px));
+      margin-inline: auto;
+      padding-block: 54px 40px;
+    }
+
+    header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      margin-bottom: 38px;
+    }
+
+    .brand-mark {
+      display: grid;
+      place-items: center;
+      width: 66px;
+      height: 66px;
+      margin-bottom: 17px;
+      border: 1px solid rgba(112, 218, 255, .45);
+      border-radius: 21px;
+      background: linear-gradient(145deg, rgba(42, 189, 213, .22), rgba(31, 83, 163, .25));
+      box-shadow: 0 0 38px rgba(37, 178, 213, .16), inset 0 1px rgba(255,255,255,.12);
+      color: #c8f5ff;
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      direction: ltr;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(24px, 4vw, 36px);
+      line-height: 1.5;
+      font-weight: 800;
+    }
+
+    .intro {
+      margin: 8px 0 0;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.8;
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 0 0 18px;
+      color: #dce8f6;
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .section-heading::before {
+      width: 4px;
+      height: 20px;
+      border-radius: 8px;
+      background: #43d5d0;
+      content: "";
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .software-card {
+      display: block;
+      overflow: hidden;
+      border: 1px solid rgba(159, 187, 217, .14);
+      border-radius: 18px;
+      background: rgba(15, 29, 47, .78);
+      color: inherit;
+      text-decoration: none;
+      transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+    }
+
+    .software-card:hover,
+    .software-card:focus-visible {
+      transform: translateY(-4px);
+      border-color: rgba(89, 217, 220, .55);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, .28), 0 0 22px rgba(35, 185, 197, .09);
+      outline: none;
+    }
+
+    .cover {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1.72;
+      background: #102037;
+    }
+
+    .card-info {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 68px;
+      padding: 14px 17px;
+    }
+
+    .card-title {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .card-type {
+      display: block;
+      margin-top: 5px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .arrow {
+      display: grid;
+      flex: 0 0 34px;
+      width: 34px;
+      height: 34px;
+      place-items: center;
+      border: 1px solid rgba(147, 177, 210, .18);
+      border-radius: 50%;
+      color: #82e8e3;
+      font-size: 17px;
+      direction: ltr;
+      transition: background .2s ease;
+    }
+
+    .software-card:hover .arrow,
+    .software-card:focus-visible .arrow { background: rgba(67, 213, 208, .12); }
+
+    footer {
+      margin-top: 34px;
+      color: #75869c;
+      font-size: 12px;
+      text-align: center;
+    }
+
+    @media (max-width: 780px) {
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 15px; }
+      .page { padding-top: 38px; }
+    }
+
+    @media (max-width: 520px) {
+      .page { width: min(100% - 28px, 420px); padding-top: 30px; }
+      header { margin-bottom: 28px; }
+      .grid { grid-template-columns: 1fr; gap: 13px; }
+      .cover { aspect-ratio: 1.9; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <div class="brand-mark" aria-hidden="true">Y/A</div>
+      <h1>يوسف عبدالصادق للدش والشبكات</h1>
+      <p class="intro">روابط السوفتات والخدمات — اضغط على الصورة للانتقال مباشرة</p>
+    </header>
+
+    <section aria-labelledby="links-heading">
+      <h2 class="section-heading" id="links-heading">الروابط المتاحة</h2>
+      <div class="grid">
+        <a class="software-card" href="https://gsharepanel.pdns.ps/aum/resel/login.php" target="_blank" rel="noopener noreferrer" aria-label="فتح G Shera Y/A">
+          <svg class="cover" viewBox="0 0 600 350" role="img" aria-label="G Shera Y/A" xmlns="http://www.w3.org/2000/svg">
+            <defs><linearGradient id="g1" x2="1" y2="1"><stop stop-color="#102c48"/><stop offset="1" stop-color="#087e8b"/></linearGradient></defs>
+            <rect width="600" height="350" fill="url(#g1)"/><circle cx="500" cy="50" r="155" fill="#35d5c7" opacity=".14"/><circle cx="73" cy="330" r="180" fill="#4ca9ff" opacity=".12"/>
+            <path d="M0 278 167 215l93 58 147-106 193 76v107H0Z" fill="#071729" opacity=".55"/>
+            <text x="300" y="160" fill="#ecffff" font-family="Arial,sans-serif" font-size="54" font-weight="700" text-anchor="middle">G Shera</text>
+            <text x="300" y="218" fill="#9cf6ed" font-family="Arial,sans-serif" font-size="31" font-weight="700" text-anchor="middle">Y/A</text>
+            <path d="M255 248h90" stroke="#9cf6ed" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+          <div class="card-info"><div><h3 class="card-title">G Shera Y/A</h3><span class="card-type">لوحة الدخول</span></div><span class="arrow" aria-hidden="true">↗</span></div>
+        </a>
+
+        <a class="software-card" href="https://share.google/fZ2zHImqwXSuCYvCs" target="_blank" rel="noopener noreferrer" aria-label="فتح سوفتات G Shera">
+          <svg class="cover" viewBox="0 0 600 350" role="img" aria-label="سوفتات G Shera" xmlns="http://www.w3.org/2000/svg">
+            <defs><linearGradient id="g2" x2="1" y2="1"><stop stop-color="#31205f"/><stop offset="1" stop-color="#a43b77"/></linearGradient></defs>
+            <rect width="600" height="350" fill="url(#g2)"/><circle cx="535" cy="278" r="170" fill="#ffb452" opacity=".16"/><circle cx="70" cy="46" r="120" fill="#b9a2ff" opacity=".13"/>
+            <rect x="36" y="44" width="528" height="262" rx="24" fill="#17132c" opacity=".26" stroke="#fff" stroke-opacity=".16"/>
+            <text x="300" y="155" fill="#fff5ff" font-family="Tahoma,Arial,sans-serif" font-size="39" font-weight="700" text-anchor="middle" direction="rtl">سوفتات</text>
+            <text x="300" y="213" fill="#ffd28c" font-family="Arial,sans-serif" font-size="47" font-weight="700" text-anchor="middle">G Shera</text>
+            <path d="M269 252h62" stroke="#f6b6ee" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+          <div class="card-info"><div><h3 class="card-title">سوفتات G Shera</h3><span class="card-type">ملفات السوفتات</span></div><span class="arrow" aria-hidden="true">↗</span></div>
+        </a>
+
+        <a class="software-card" href="https://alex.veriguard.top/login.php" target="_blank" rel="noopener noreferrer" aria-label="فتح VeriGuard">
+          <svg class="cover" viewBox="0 0 600 350" role="img" aria-label="VeriGuard" xmlns="http://www.w3.org/2000/svg">
+            <defs><linearGradient id="g3" x2="1" y2="1"><stop stop-color="#102a39"/><stop offset="1" stop-color="#14745c"/></linearGradient></defs>
+            <rect width="600" height="350" fill="url(#g3)"/><circle cx="300" cy="178" r="155" fill="none" stroke="#53e3ad" stroke-opacity=".12" stroke-width="2"/><circle cx="300" cy="178" r="115" fill="none" stroke="#53e3ad" stroke-opacity=".16" stroke-width="2"/>
+            <path d="m300 75 78 30v63c0 52-32 89-78 112-46-23-78-60-78-112v-63Z" fill="#49d7a2" opacity=".15" stroke="#75f0c1" stroke-width="3"/>
+            <path d="m267 169 23 24 48-52" fill="none" stroke="#a9ffda" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="300" y="300" fill="#eafff5" font-family="Arial,sans-serif" font-size="42" font-weight="700" text-anchor="middle">VeriGuard</text>
+          </svg>
+          <div class="card-info"><div><h3 class="card-title">VeriGuard</h3><span class="card-type">لوحة الدخول</span></div><span class="arrow" aria-hidden="true">↗</span></div>
+        </a>
+
+        <a class="software-card" href="https://www.mediafire.com/folder/33hn7oixztodn/VeriGuard+CAS" target="_blank" rel="noopener noreferrer" aria-label="فتح سوفتات VeriGuard">
+          <svg class="cover" viewBox="0 0 600 350" role="img" aria-label="سوفتات VeriGuard" xmlns="http://www.w3.org/2000/svg">
+            <defs><linearGradient id="g4" x2="1" y2="1"><stop stop-color="#182747"/><stop offset="1" stop-color="#315aa0"/></linearGradient></defs>
+            <rect width="600" height="350" fill="url(#g4)"/><path d="M0 272 168 209l112 57 133-103 187 82v105H0Z" fill="#0c1931" opacity=".65"/>
+            <rect x="233" y="57" width="134" height="112" rx="19" fill="#8bb4ff" opacity=".18" stroke="#b6ceff" stroke-width="3"/>
+            <path d="M267 57V43a33 33 0 0 1 66 0v14" fill="none" stroke="#b6ceff" stroke-width="8" stroke-linecap="round"/>
+            <path d="M285 110h30m-15-15v30" stroke="#d7e5ff" stroke-width="7" stroke-linecap="round"/>
+            <text x="300" y="226" fill="#f3f6ff" font-family="Tahoma,Arial,sans-serif" font-size="37" font-weight="700" text-anchor="middle" direction="rtl">سوفتات</text>
+            <text x="300" y="276" fill="#b6ceff" font-family="Arial,sans-serif" font-size="35" font-weight="700" text-anchor="middle">VeriGuard</text>
+          </svg>
+          <div class="card-info"><div><h3 class="card-title">سوفتات VeriGuard</h3><span class="card-type">ملفات السوفتات</span></div><span class="arrow" aria-hidden="true">↗</span></div>
+        </a>
+
+        <a class="software-card" href="https://dahab.a-cas.xyz/login.php" target="_blank" rel="noopener noreferrer" aria-label="فتح ACAS">
+          <svg class="cover" viewBox="0 0 600 350" role="img" aria-label="ACAS" xmlns="http://www.w3.org/2000/svg">
+            <defs><linearGradient id="g5" x2="1" y2="1"><stop stop-color="#38260f"/><stop offset="1" stop-color="#a46a19"/></linearGradient></defs>
+            <rect width="600" height="350" fill="url(#g5)"/><circle cx="300" cy="173" r="145" fill="none" stroke="#ffd574" stroke-opacity=".14" stroke-width="2"/><circle cx="300" cy="173" r="112" fill="none" stroke="#ffd574" stroke-opacity=".22" stroke-width="2"/>
+            <path d="m300 73 88 34v65c0 58-38 99-88 121-50-22-88-63-88-121v-65Z" fill="#ffca59" opacity=".15" stroke="#ffe0a0" stroke-width="3"/>
+            <text x="300" y="190" fill="#fff3d3" font-family="Arial,sans-serif" font-size="58" font-weight="800" text-anchor="middle">ACAS</text>
+            <path d="M266 224h68" stroke="#ffdc8e" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+          <div class="card-info"><div><h3 class="card-title">ACAS</h3><span class="card-type">لوحة الدخول</span></div><span class="arrow" aria-hidden="true">↗</span></div>
+        </a>
+
+        <a class="software-card" href="https://www.mediafire.com/file/bmpia9m3c8jmq8y/%25D8%25B3%25D9%2588%25D9%2581%25D8%25AA%25D8%25A7%25D8%25AA_ACAS.rar/file?fbclid=IwdGRjcAWBXedjbGNrBYFd1WV4dG4DYWVtAjExAHBkb2YBc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfIuL5Kt5KgbTj9vrLQhUXpdV_pLi4kqfSr0AZ3rPUfSw-DlyzE2QcFqCn89s_aem_hi1bBfSWD-L7FEpnDgPmeQ" target="_blank" rel="noopener noreferrer" aria-label="فتح سوفتات ACAS">
+          <svg class="cover" viewBox="0 0 600 350" role="img" aria-label="سوفتات ACAS" xmlns="http://www.w3.org/2000/svg">
+            <defs><linearGradient id="g6" x2="1" y2="1"><stop stop-color="#3d2021"/><stop offset="1" stop-color="#a4473b"/></linearGradient></defs>
+            <rect width="600" height="350" fill="url(#g6)"/><circle cx="540" cy="50" r="135" fill="#ffbd79" opacity=".13"/><circle cx="67" cy="306" r="170" fill="#ff836e" opacity=".13"/>
+            <path d="M226 81h110l55 55v78H226Z" fill="#ffd2b5" opacity=".15" stroke="#ffccb0" stroke-width="3" stroke-linejoin="round"/><path d="M336 81v56h55" fill="none" stroke="#ffccb0" stroke-width="3"/>
+            <path d="M279 161h58m-58 21h58" stroke="#ffe6d6" stroke-width="7" stroke-linecap="round"/>
+            <text x="300" y="268" fill="#fff3ed" font-family="Tahoma,Arial,sans-serif" font-size="38" font-weight="700" text-anchor="middle" direction="rtl">سوفتات ACAS</text>
+            <path d="M265 294h70" stroke="#ffb19a" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+          <div class="card-info"><div><h3 class="card-title">سوفتات ACAS</h3><span class="card-type">ملف السوفتات</span></div><span class="arrow" aria-hidden="true">↗</span></div>
+        </a>
+      </div>
+    </section>
+
+    <footer>يوسف عبدالصادق للدش والشبكات <span dir="ltr">· Y/A</span></footer>
+  </main>
+</body>
+</html>
